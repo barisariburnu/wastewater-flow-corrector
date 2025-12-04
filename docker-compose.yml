@@ -1,0 +1,11 @@
+# Wastewater Flow Corrector - Docker Compose Configuration
+services:
+  app:
+    build: .
+    container_name: wastewater-flow-corrector
+    env_file:
+      - .env
+    # Optionally mount source for development
+    # volumes:
+    #   - ./src:/app/src
+    restart: on-failure

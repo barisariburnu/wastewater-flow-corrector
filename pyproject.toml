@@ -1,0 +1,24 @@
+[project]
+name = "wastewater-flow-corrector"
+version = "0.1.0"
+description = "A spatial analysis tool for detecting and correcting sewer line flow directions based on symbol points"
+readme = "README.md"
+authors = [
+    {name = "Baris Ariburnu", email = "barisariburnu@users.noreply.github.com"}
+]
+requires-python = ">=3.11"
+dependencies = [
+    "oracledb>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "shapely>=2.0.0",
+]
+keywords = ["gis", "spatial", "oracle", "wastewater", "sewer", "pipeline"]
+license = {text = "MIT"}
+
+[project.urls]
+Homepage = "https://github.com/barisariburnu/wastewater-flow-corrector"
+Repository = "https://github.com/barisariburnu/wastewater-flow-corrector"
+Issues = "https://github.com/barisariburnu/wastewater-flow-corrector/issues"
+
+[project.scripts]
+wastewater-corrector = "src.main:main"
